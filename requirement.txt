@@ -1,0 +1,10 @@
+autogen
+autogen-agentchat
+autogen-core
+autogen-ext
+autogen-ext[anthropic]
+autogen-ext[ollama]
+autogen-ext[http-tool]
+langchain_community
+autogen-ext[mem0]
+autogen-ext[mem0-local]
